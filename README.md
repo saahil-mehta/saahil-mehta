@@ -1,7 +1,7 @@
 <a href="https://saahil.co.uk">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Production AI needs governed data underneath it. I build both. Associate Director, Data &amp; Insights · South Pole · London" src="assets/banner-light.svg" width="100%">
+    <img alt="Production AI rests on a governed data platform. I build both. Associate Director, Data &amp; Insights · South Pole · London" src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
