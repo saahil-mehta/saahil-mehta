@@ -1,22 +1,22 @@
 <a href="https://saahil.co.uk">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="I lead data and AI at South Pole, and I still ship the systems myself. Associate Director, Data &amp; Insights · South Pole · London" src="assets/banner-light.svg" width="100%">
+    <img alt="Production AI needs governed data underneath it. I build both. Associate Director, Data &amp; Insights · South Pole · London" src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
 ## Now
 
-I lead a team of six and own the data platform, the marts and the reporting stack for the whole company.
+At South Pole, I built Orca for the whole company and rebuilt the GCP data platform underneath it while leading the six-person team.
 
-Most of my time goes into Orca, the enterprise AI assistant I built for the business, and the governed platform underneath it: a semantic layer that tells Orca what our data means, self-hosted orchestration, access governance that runs itself, and cost monitoring across every project we have.
+That spans modular Terraform infrastructure, self-hosted Dagster orchestration, a semantic layer on OpenMetadata, automated IAM pull requests and FinOps across every project we run.
 
-I wrote the data strategy the executive committee adopted, and I commit code most days.
+I wrote the data strategy ExCo adopted and ship production code daily across Python, SQL, TypeScript and Terraform.
 
 
 ## Work
 
-The systems in production at South Pole, designed and built by me with the team.
+Production systems designed and built at South Pole.
 
 - **Orca** · AI assistant, in production since Jun 2026. South Pole's enterprise AI assistant, open to the whole company. Deep research over the web and company data, South Pole-format documents, decks and sales proposals, scheduled runs, memory, and sharing with version history.
 - **Orca Semantics** · Semantic layer, in production since Jul 2026. A governed semantic layer on self-hosted OpenMetadata: plain-English definitions, certified metric SQL, a glossary and named owners per domain, all version controlled.
@@ -49,7 +49,7 @@ Owners are named once, in the semantic layer, and access approvals, quality rout
 
 Seven years across South Pole, Publicis Groupe and WPP.
 
-- **Associate Director, Data & Insights**, South Pole, Jul 2026 to present. Lead a team of six and own the data platform, marts and reporting stack for the whole company. Set the data strategy the executive committee adopted, and build the systems above with the team.
+- **Associate Director, Data & Insights**, South Pole, Jul 2026 to present. Architect and ship the data platform, enterprise AI layer and reporting stack for the whole company, set the data strategy ExCo adopted, and lead the six-person team.
 - **Lead Specialist, Data Engineering**, South Pole, Mar 2024 to Jul 2026. Own the climate-finance data estate: the move to Terraform, governed services that let AI workloads reach sensitive carbon-credit data without breaking access controls, and the first company-wide release of the AI assistant.
 - **Senior Data Engineer II**, Publicis Groupe, Digitas UK, Jul 2023 to Mar 2024. Cut flagship GCP + Airflow workloads from four hours to two. Built GitHub Actions CI/CD that replaced manual deployments.
 
@@ -66,7 +66,7 @@ Mentoring, a museum archive, and where I studied.
 
 ## Let's talk.
 
-About building AI systems people actually use, leading data teams, or your data and cloud estate.
+About production AI systems, data platform architecture, GCP and FinOps, or senior IC engineering work.
 
 [self@saahil.co.uk](mailto:self@saahil.co.uk) · [LinkedIn](https://www.linkedin.com/in/saahil-mehta) · [Book a call](https://calendly.com/saahil_mehta/30min)
 
